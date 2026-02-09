@@ -41,3 +41,7 @@ test("hello world", () => {
 ```
 
 For more information, read the Bun API docs in `node_modules/bun-types/docs/**.mdx`.
+
+## SolidJS
+
+Follow the best practices in [SOLID_BEST_PRACTICES.md](./docs/SOLID_BEST_PRACTICES.md).

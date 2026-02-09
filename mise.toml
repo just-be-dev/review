@@ -8,5 +8,8 @@ pin = true
 [hooks]
 postinstall = "bun install"
 
+[tasks.test]
+run = "bun test"
+
 [env]
 _.path = "node_modules/.bin"
