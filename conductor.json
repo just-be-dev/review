@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "setup": "mise trust && mise install",
+    "run": "bun run index.ts",
+    "runScriptMode": "concurrent"
+  }
+}
