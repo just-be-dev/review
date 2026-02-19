@@ -1,8 +1,8 @@
 {
-  "name": "reviewer",
+  "name": "@just-be/review",
   "module": "index.tsx",
   "type": "module",
-  "private": true,
+  "private": false,
   "scripts": {
     "build": "bun build.ts"
   },
