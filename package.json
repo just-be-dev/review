@@ -3,6 +3,9 @@
   "module": "index.tsx",
   "type": "module",
   "private": true,
+  "scripts": {
+    "build": "bun build.ts"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
