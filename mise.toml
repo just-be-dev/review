@@ -8,6 +8,12 @@ pin = true
 [hooks]
 postinstall = "bun install"
 
+[tasks.build]
+run = "bun run build"
+
+[tasks.run]
+run = "bun index.tsx"
+
 [tasks.test]
 run = "bun test"
 
